@@ -30,7 +30,7 @@ jobs:
 
       - name: Install Dependencies
         run: |
-          pip install webull-python-sdk-core webull-python-sdk-trade webull-python-sdk-mdata requests yfinance pandas numpy tqdm
+          pip install webull-python-sdk-core webull-python-sdk-trade webull-python-sdk-mdata requests yfinance pandas numpy tqdm lxml
 
       - name: Run ETF Script and commit (x10)
         run: |
