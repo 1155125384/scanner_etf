@@ -60,7 +60,7 @@ MSMR,64.0,blended,Hold,equity_us,34.88,5.0,100.0,"3yr, 5yr",2026-11-30,55,-0.4,-
 VRIG,64.0,blended,Hold,bond,25.07,5.0,100.0,"3yr, 5yr, 10yr",2026-11-30,55,0.1,0.1,62.3,0.81,0.0,0.1,-0.0,1.7,-1.7,17442824.0,5056,1.0,,,,,"Uptrend, MACD+, BeatingAvgBench, BeatingAllBench",1.0,1.0,,,,,,
 DFNL,64.0,blended,Hold,equity_us,46.66,4.4,88.0,"3yr, 5yr",2026-11-30,58,0.7,-4.5,80.7,3.75,-0.1,1.2,-4.6,19.5,-17.9,2101857.0,4419,-2.9,-2.7,-0.9,-3.0,-5.1,"Overbought(RSI), VolumeSurge, MACD+",,,,,,,,
 HAP,64.0,blended,Hold,equity_us,68.31,4.4,88.0,"3yr, 5yr, 10yr",2026-11-30,58,0.4,-2.7,90.4,2.58,0.7,0.5,-1.2,18.0,-19.6,1668762.0,4023,-3.6,-3.4,-1.5,-3.6,-5.8,"Overbought(RSI), VolumeSurge, MACD+",,,,,,,,
-AMUN,64.0,blended,Hold,equity_us,26.0,4.0,80.0,"3yr, 5yr, 10yr",2026-11-30,60,,,47.8,4.15,-0.0,0.1,-0.0,6.2,-1.6,1423471.0,447,-4.0,-3.8,-2.0,-4.1,-6.2,"VolumeSurge, MACD+, Leveraged, ShortHistory",,,,,,,,
+AMUN,64.0,blended,Hold,equity_us,26.01,4.0,80.0,"3yr, 5yr, 10yr",2026-11-30,60,,,50.0,4.46,0.0,0.1,-0.1,6.2,-1.6,1426636.0,448,-4.0,-3.8,-1.9,-4.1,-6.2,"VolumeSurge, MACD+, Leveraged, ShortHistory",,,,,,,,
 FLHY,64.0,blended,Hold,bond,23.06,4.0,80.0,"3yr, 5yr",2026-11-30,60,-0.3,-0.9,41.2,7.49,-0.0,-0.3,-0.9,5.1,-7.5,6433939.0,5041,0.6,,,,,"Downtrend, VolumeSurge, BeatingAvgBench, BeatingAllBench",0.7,0.6,,,,,,
 SCSB,64.0,blended,Hold,bond,24.59,4.0,80.0,"3yr, 5yr, 10yr",2026-11-30,60,,,59.2,2.64,0.1,0.4,-0.0,4.1,-2.5,151425.0,403,1.3,,,,,"VolumeSurge, MACD+, BeatingAvgBench, BeatingAllBench, LowLiquidity, ShortHistory",1.3,1.2,,,,,,
 FUSI,64.0,blended,Hold,bond,50.29,5.0,100.0,3yr,2026-11-30,55,-0.1,-0.2,45.7,1.02,0.1,-0.3,-0.2,3.8,-2.0,1732149.0,1575,0.6,,,,,"Downtrend, MACD+, BeatingAvgBench, BeatingAllBench, ShortHistory",0.6,0.5,,,,,,
